@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+
+<!--
+  ============================================================
+  LINK HUB — BLANK TEMPLATE (black theme, 5 columns)
+  ============================================================
+  How to use:
+    1. Each column is marked COLUMN 1 … COLUMN 5 below.
+    2. Swap the logo placeholder for an <img> (example in each column).
+    3. Rename the section buttons and fill in the links.
+    4. Every collapse needs a UNIQUE id. The pattern used here is
+         c{column}s{section}-collapse   e.g. c2s3 = column 2, section 3
+       The button's data-bs-target must match it (with a #).
+    5. To add a section, copy a whole <li class="mb-1"> … </li> block
+       and give it a new id.
+    6. To add a link, copy one <li><a …></a></li> line.
+  ============================================================
+-->
+
+<head>
+  <!-- ===== Page info ===== -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Link Hub</title>
+  <link rel="icon" type="image/x-icon" href="personal.png">
+
+  <!-- ===== Bootstrap core CSS ===== -->
+  <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ===== Custom sidebar styles (column sizing, toggles, hover colors) ===== -->
+  <link href="sidebars.css" rel="stylesheet">
+
+  <!-- ===== Page-specific styles ===== -->
+  <style>
+    /* Black textured page background; page itself does not scroll,
+       each column scrolls on its own instead */
+    body {
+      margin: 0;
+      overflow: hidden;
+      background-color: #000000;
+      background-image: url("https://www.transparenttextures.com/patterns/asfalt-dark.png");
+    }
+
+    /* Full-height row that holds the 5 columns */
+    #VH {
+      height: 100vh;
+    }
+
+    /* Black textured background for every column */
+    .bg-costem {
+      background-color: #000000;
+      background-image: url("https://www.transparenttextures.com/patterns/binding-dark.png");
+      border-right: 1px solid #1a1a1a; /* thin divider between columns */
+    }
+
+    .bg-costem:last-child {
+      border-right: none;
+    }
+
+    /* Logo / image slot at the top of each column */
+    .BasketDG {
+      height: 112.5px;
+      width: 112.5px;
+    }
+
+    /* Placeholder box shown until a real logo image is added */
+    .logo-placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 15px auto;
+      border: 2px dashed #333333;
+      color: #666666;
+      font-size: .85rem;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ==========================================================
+       MAIN ROW — 5 equal columns (each is 20% wide, set in sidebars.css)
+       ========================================================== -->
+  <div class="row g-0" id="VH">
+
+    <!-- ========================================================
+         COLUMN 1
+         ======================================================== -->
+    <div class="col bg-costem">
+
+      <!-- Logo: replace this div with
+           <img src="your-image.png" alt="Column 1" class="rounded BasketDG"> -->
+      <div class="BasketDG logo-placeholder rounded">Logo 1</div>
+
+      <ul class="list-unstyled ps-0">
+
+        <!-- ---- Section 1 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c1s1-collapse" aria-expanded="false">
+            Section 1
+          </button>
+          <div class="collapse" id="c1s1-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- ---- Section 2 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c1s2-collapse" aria-expanded="false">
+            Section 2
+          </button>
+          <div class="collapse" id="c1s2-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- ---- Section 3 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c1s3-collapse" aria-expanded="false">
+            Other
+          </button>
+          <div class="collapse" id="c1s3-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+      </ul>
+    </div>
+    <!-- ===== END COLUMN 1 ===== -->
+
+
+    <!-- ========================================================
+         COLUMN 2
+         ======================================================== -->
+    <div class="col bg-costem">
+
+      <!-- Logo: replace this div with
+           <img src="your-image.png" alt="Column 2" class="rounded BasketDG"> -->
+      <div class="BasketDG logo-placeholder rounded">Logo 2</div>
+
+      <ul class="list-unstyled ps-0">
+
+        <!-- ---- Section 1 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c2s1-collapse" aria-expanded="false">
+            Section 1
+          </button>
+          <div class="collapse" id="c2s1-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- ---- Section 2 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c2s2-collapse" aria-expanded="false">
+            Section 2
+          </button>
+          <div class="collapse" id="c2s2-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- ---- Section 3 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c2s3-collapse" aria-expanded="false">
+            Other
+          </button>
+          <div class="collapse" id="c2s3-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+      </ul>
+    </div>
+    <!-- ===== END COLUMN 2 ===== -->
+
+
+    <!-- ========================================================
+         COLUMN 3
+         ======================================================== -->
+    <div class="col bg-costem">
+
+      <!-- Logo: replace this div with
+           <img src="your-image.png" alt="Column 3" class="rounded BasketDG"> -->
+      <div class="BasketDG logo-placeholder rounded">Logo 3</div>
+
+      <ul class="list-unstyled ps-0">
+
+        <!-- ---- Section 1 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c3s1-collapse" aria-expanded="false">
+            Section 1
+          </button>
+          <div class="collapse" id="c3s1-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- ---- Section 2 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c3s2-collapse" aria-expanded="false">
+            Section 2
+          </button>
+          <div class="collapse" id="c3s2-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- ---- Section 3 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c3s3-collapse" aria-expanded="false">
+            Other
+          </button>
+          <div class="collapse" id="c3s3-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+      </ul>
+    </div>
+    <!-- ===== END COLUMN 3 ===== -->
+
+
+    <!-- ========================================================
+         COLUMN 4
+         ======================================================== -->
+    <div class="col bg-costem">
+
+      <!-- Logo: replace this div with
+           <img src="your-image.png" alt="Column 4" class="rounded BasketDG"> -->
+      <div class="BasketDG logo-placeholder rounded">Logo 4</div>
+
+      <ul class="list-unstyled ps-0">
+
+        <!-- ---- Section 1 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c4s1-collapse" aria-expanded="false">
+            Section 1
+          </button>
+          <div class="collapse" id="c4s1-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- ---- Section 2 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c4s2-collapse" aria-expanded="false">
+            Section 2
+          </button>
+          <div class="collapse" id="c4s2-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- ---- Section 3 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c4s3-collapse" aria-expanded="false">
+            Other
+          </button>
+          <div class="collapse" id="c4s3-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+      </ul>
+    </div>
+    <!-- ===== END COLUMN 4 ===== -->
+
+
+    <!-- ========================================================
+         COLUMN 5
+         ======================================================== -->
+    <div class="col bg-costem">
+
+      <!-- Logo: replace this div with
+           <img src="your-image.png" alt="Column 5" class="rounded BasketDG"> -->
+      <div class="BasketDG logo-placeholder rounded">Logo 5</div>
+
+      <ul class="list-unstyled ps-0">
+
+        <!-- ---- Section 1 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c5s1-collapse" aria-expanded="false">
+            Section 1
+          </button>
+          <div class="collapse" id="c5s1-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- ---- Section 2 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c5s2-collapse" aria-expanded="false">
+            Section 2
+          </button>
+          <div class="collapse" id="c5s2-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- ---- Section 3 ---- -->
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#c5s3-collapse" aria-expanded="false">
+            Other
+          </button>
+          <div class="collapse" id="c5s3-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="#" target="_blank" class="link-light rounded">Link 1</a></li>
+              <li><a href="#" target="_blank" class="link-light rounded">Link 2</a></li>
+            </ul>
+          </div>
+        </li>
+
+      </ul>
+    </div>
+    <!-- ===== END COLUMN 5 ===== -->
+
+  </div>
+  <!-- ===== END MAIN ROW ===== -->
+
+
+  <!-- ==========================================================
+       COPY-PASTE SNIPPETS
+       ==========================================================
+
+    New section (change BOTH ids — the target and the collapse):
+
+        <li class="mb-1">
+          <button class="btn btn-toggle align-items-center rounded collapsed text-white" data-bs-toggle="collapse"
+            data-bs-target="#cXsY-collapse" aria-expanded="false">
+            Section Name
+          </button>
+          <div class="collapse" id="cXsY-collapse">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li><a href="https://example.com" target="_blank" class="link-light rounded">Link Name</a></li>
+            </ul>
+          </div>
+        </li>
+
+    New link:
+
+        <li><a href="https://example.com" target="_blank" class="link-light rounded">Link Name</a></li>
+
+    Logo image:
+
+        <img src="your-image.png" alt="Description" class="rounded BasketDG">
+  ========================================================== -->
+
+
+  <!-- ===== Scripts: Bootstrap (makes the dropdowns open/close) ===== -->
+  <script src="../assets/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="sidebars.js"></script>
+</body>
+
+</html>
